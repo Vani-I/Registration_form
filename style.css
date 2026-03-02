@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Google Sans', sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    background-color: navy;
+    padding: 25px 30px;
+    width: 470px;
+    border-radius: 15px;
+    border: 2px solid white;
+    box-shadow: 5px 10px 25px blue;
+    margin: 15px auto;
+    text-align: center;
+}
+
+form {
+    width: 500px;
+    margin: 15px auto;
+}
+
+fieldset {
+    width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 0 auto;
+}
+
+legend {
+    background-color: navy;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"] {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    background-color: darkgreen;
+    color: white;
+    font-family: monospace;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    background-color: darkgreen;
+    color: white;
+}
+
+input:required {
+    border: 3px solid red;
+}
+
+input:optional {
+    border: 3px dashed yellow;
+}
+
+input:focus {
+    background-color: aquamarine;
+}
+
+input:focus + p {
+    display: block;
+}
+
+.tooltip {
+    background-color: green;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    display: none;
+}
+
+.wrong, .correct {
+    height: 25px;
+    width: 25px;
+    margin-right: 10px;
+    display: none;
+}
+
+input[type="email"]:valid ~ img.correct {
+    display: inline;
+}
+
+input[type="email"]:invalid ~ img.wrong {
+    display: inline;
+}
+
+input[type="radio"]:checked {
+    height: 20px;
+    width: 20px;
+}
+
+input[type="radio"]:checked + label {
+    color: aqua;
+    font-size: 25px;
+    font-style: italic;
+    text-decoration: underline;
+}
